@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>/</loc><priority>1.0</priority></url>
+  <url><loc>/products</loc><priority>0.9</priority></url>
+  <url><loc>/custom-packaging</loc><priority>0.8</priority></url>
+  <url><loc>/industries</loc><priority>0.8</priority></url>
+  <url><loc>/industries/food-beverage</loc><priority>0.7</priority></url>
+  <url><loc>/industries/ecommerce-d2c</loc><priority>0.7</priority></url>
+  <url><loc>/industries/agriculture-seeds</loc><priority>0.7</priority></url>
+  <url><loc>/industries/fmcg</loc><priority>0.7</priority></url>
+  <url><loc>/industries/pharmaceuticals</loc><priority>0.7</priority></url>
+  <url><loc>/industries/cosmetics-personal-care</loc><priority>0.7</priority></url>
+  <url><loc>/industries/electronics</loc><priority>0.7</priority></url>
+  <url><loc>/industries/manufacturing</loc><priority>0.7</priority></url>
+  <url><loc>/industries/retail-gifts</loc><priority>0.7</priority></url>
+  <url><loc>/industries/industrial-supply</loc><priority>0.7</priority></url>
+  <url><loc>/about</loc><priority>0.6</priority></url>
+  <url><loc>/contact</loc><priority>0.7</priority></url>
+  <url><loc>/request-quote</loc><priority>0.9</priority></url>
+  <url><loc>/faq</loc><priority>0.6</priority></url>
+  <url><loc>/privacy-policy</loc><priority>0.3</priority></url>
+  <url><loc>/terms</loc><priority>0.3</priority></url>
+</urlset>
