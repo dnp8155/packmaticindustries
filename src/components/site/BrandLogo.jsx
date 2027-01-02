@@ -6,8 +6,8 @@ import { cn } from '@/lib/utils';
 export default function BrandLogo({ settings, className = 'h-10 w-10', iconClass = 'h-5 w-5' }) {
   if (settings?.logo_url) {
     return (
-      <span className={cn('block overflow-hidden bg-white', className)}>
-        <Image src={settings.logo_url} alt={`${settings.company_name || 'Company'} logo`} className="h-full w-full object-contain" fittingType="fit" />
+      <span className={cn('block overflow-hidden rounded-md bg-white p-0.5 shadow-sm', className)}>
+        <img src={settings.logo_url} alt={`${settings.company_name || 'Packmatic'} logo`} className="h-full w-full object-contain" />
       </span>
     );
   }

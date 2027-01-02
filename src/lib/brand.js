@@ -5,6 +5,7 @@
  */
 export const DEFAULT_SETTINGS = {
   company_name: 'Packmatic',
+  logo_url: '/logo.png',
   tagline: 'Industrial Packaging Partner',
   phone: '',
   email: '',
