@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://packmaticindustries.vercel.app/</loc><priority>1.0</priority><changefreq>weekly</changefreq></url>
-  <url><loc>https://packmaticindustries.vercel.app/products</loc><priority>0.95</priority><changefreq>weekly</changefreq></url>
-  <url><loc>https://packmaticindustries.vercel.app/products/corrugated-boxes</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
-  <url><loc>https://packmaticindustries.vercel.app/products/packaging-tapes</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
-  <url><loc>https://packmaticindustries.vercel.app/products/protective-packaging</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
-  <url><loc>https://packmaticindustries.vercel.app/products/strapping-lashing</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
-  <url><loc>https://packmaticindustries.vercel.app/products/pallets-covers</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
-  <url><loc>https://packmaticindustries.vercel.app/custom-packaging</loc><priority>0.85</priority><changefreq>monthly</changefreq></url>
-  <url><loc>https://packmaticindustries.vercel.app/industries</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
-  <url><loc>https://packmaticindustries.vercel.app/about</loc><priority>0.75</priority><changefreq>monthly</changefreq></url>
-  <url><loc>https://packmaticindustries.vercel.app/contact</loc><priority>0.85</priority><changefreq>monthly</changefreq></url>
-  <url><loc>https://packmaticindustries.vercel.app/request-quote</loc><priority>0.95</priority><changefreq>weekly</changefreq></url>
-  <url><loc>https://packmaticindustries.vercel.app/faq</loc><priority>0.65</priority><changefreq>monthly</changefreq></url>
-  <url><loc>https://packmaticindustries.vercel.app/privacy-policy</loc><priority>0.3</priority><changefreq>yearly</changefreq></url>
-  <url><loc>https://packmaticindustries.vercel.app/terms</loc><priority>0.3</priority><changefreq>yearly</changefreq></url>
+  <url><loc>https://packmaticind.com/</loc><priority>1.0</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://packmaticind.com/products</loc><priority>0.95</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://packmaticind.com/products/corrugated-boxes</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://packmaticind.com/products/packaging-tapes</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://packmaticind.com/products/protective-packaging</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://packmaticind.com/products/strapping-lashing</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://packmaticind.com/products/pallets-covers</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://packmaticind.com/custom-packaging</loc><priority>0.85</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://packmaticind.com/industries</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://packmaticind.com/about</loc><priority>0.75</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://packmaticind.com/contact</loc><priority>0.85</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://packmaticind.com/request-quote</loc><priority>0.95</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://packmaticind.com/faq</loc><priority>0.65</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://packmaticind.com/privacy-policy</loc><priority>0.3</priority><changefreq>yearly</changefreq></url>
+  <url><loc>https://packmaticind.com/terms</loc><priority>0.3</priority><changefreq>yearly</changefreq></url>
 </urlset>
