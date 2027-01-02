@@ -28,7 +28,7 @@ export default function IndustryDetailCta({ industry }) {
               Request a quote
             </Link>
             <Link to="/contact" className="btn-ghost-light">
-              Contact Packmatics
+              Contact Packmatic
             </Link>
           </div>
         </Reveal>

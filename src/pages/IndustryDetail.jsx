@@ -22,7 +22,7 @@ export default function IndustryDetail() {
   const [loading, setLoading] = useState(true);
 
   useSeo({
-    title: industry ? `${industry.name} Packaging — Packmatics` : 'Industry not found — Packmatics',
+    title: industry ? `${industry.name} Packaging — Packmatic` : 'Industry not found — Packmatic',
     description:
       industry?.description ||
       'Packaging requirements reviewed sector by sector, with specifications confirmed before quotation.',

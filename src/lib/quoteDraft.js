@@ -6,7 +6,7 @@ import { DEFAULT_COUNTRY } from '@/lib/quoteOptions';
  * draft is never restored into another's session. Cleared once the enquiry is
  * safely stored.
  */
-const PREFIX = 'packmatics.quoteDraft';
+const PREFIX = 'packmatic.quoteDraft';
 
 export function draftKey(userId) {
   return `${PREFIX}.${userId || 'guest'}`;

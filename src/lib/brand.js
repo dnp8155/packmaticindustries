@@ -4,7 +4,7 @@
  * Contact details are intentionally blank until the business fills them in.
  */
 export const DEFAULT_SETTINGS = {
-  company_name: 'Packmatics',
+  company_name: 'Packmatic',
   tagline: 'Industrial Packaging Partner',
   phone: '',
   email: '',
