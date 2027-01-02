@@ -54,13 +54,13 @@ export default function Header() {
     >
       <div className="shell flex h-16 items-center justify-between gap-6 lg:h-[74px]">
         <Link to="/" className="flex items-center gap-3 text-foreground" aria-label={`${companyName(settings)} home`}>
-          <BrandLogo settings={settings} className="h-10 w-10" iconClass="h-6 w-6" />
-          <span className="h-8 w-px bg-[#9CA3AF]/70" aria-hidden="true" />
+          <BrandLogo settings={settings} className="h-11 w-11" iconClass="h-7 w-7" />
+          <span className="h-10 w-[1.5px] bg-[#9CA3AF]" aria-hidden="true" />
           <span className="flex flex-col leading-none">
-            <span className="font-display text-[1.25rem] font-extrabold uppercase tracking-[0.04em] text-[#4E3629] dark:text-white">
+            <span className="font-['Oswald',sans-serif] text-[1.65rem] font-bold uppercase leading-[0.95] tracking-[0.03em] text-[#4E3629] dark:text-white">
               PACKMATIC
             </span>
-            <span className="mt-0.5 font-display text-[10px] font-semibold uppercase tracking-[0.34em] text-[#5C5C58] dark:text-white/75">
+            <span className="mt-[2px] font-['Oswald',sans-serif] text-[0.78rem] font-medium uppercase leading-none tracking-[0.31em] text-[#5C5C58] dark:text-white/75">
               INDUSTRIES
             </span>
           </span>
