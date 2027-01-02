@@ -172,9 +172,14 @@ export default function Footer() {
           </p>
           <p>
             Powered By{' '}
-            <span className="bg-gradient-to-r from-[#00E5B8] via-[#00A8FF] to-[#FFB020] bg-clip-text font-display text-[11px] font-bold tracking-[0.08em] text-transparent">
+            <a
+              href="https://www.brightlooptechnology.in/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bg-gradient-to-r from-[#00E5B8] via-[#00A8FF] to-[#FFB020] bg-clip-text font-display text-[11px] font-bold tracking-[0.08em] text-transparent transition-opacity hover:opacity-80"
+            >
               BrightLoop Technology
-            </span>
+            </a>
           </p>
         </div>
       </div>
