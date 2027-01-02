@@ -3,7 +3,7 @@
  * Seed data can be customized below or managed via the admin panel (persisted in localStorage).
  */
 
-const STORAGE_PREFIX = 'packmatic_store_v1_';
+const STORAGE_PREFIX = 'packmatic_store_v2_';
 
 function readStore(name, fallback = []) {
   if (typeof window === 'undefined') return fallback;
@@ -182,8 +182,154 @@ const entities = new Proxy(
     },
   }
 );
+const SEED_CATEGORIES = [
+  {
+    id: 'cat_plain_corrugated',
+    name: 'Plain Corrugated Boxes',
+    slug: 'corrugated-boxes',
+    short_description: 'Heavy-duty 3, 5 and 7 ply plain brown kraft corrugated cartons for bulk shipping and warehousing.',
+    description: 'Reliable, unprinted corrugated boxes manufactured from high-BF virgin and recycled kraft paper in custom dimensions and ply strengths.',
+    image_url: 'https://media.base44.com/images/public/6acfc38194e1dc3bf5a3af69/31bcac154_generated_image.png',
+    is_published: true,
+    sort_order: 1,
+  },
+  {
+    id: 'cat_single_colour',
+    name: 'Single Colour Printed Boxes',
+    slug: 'single-colour-printed-boxes',
+    short_description: 'Flexo single-colour branded corrugated cartons with crisp logo, handling symbols and batch marks.',
+    description: 'Cost-effective single colour flexographic printing directly on kraft corrugated board for clean brand identification and shipping clarity.',
+    image_url: 'https://media.base44.com/images/public/6acfc38194e1dc3bf5a3af69/39ba95442_generated_image.png',
+    is_published: true,
+    sort_order: 2,
+  },
+  {
+    id: 'cat_offset_printed',
+    name: 'Offset Printed Corrugated Boxes',
+    slug: 'offset-printed-boxes',
+    short_description: 'High-resolution full-colour laminated corrugated boxes built for retail shelves and premium branding.',
+    description: 'Offset printed top sheets laminated onto strong E, B or C flute corrugated board with matte, gloss or UV finishing options.',
+    image_url: 'https://media.base44.com/images/public/6acfc38194e1dc3bf5a3af69/e0436c830_generated_image.png',
+    is_published: true,
+    sort_order: 3,
+  },
+  {
+    id: 'cat_stretch_film',
+    name: 'Stretch Film',
+    slug: 'stretch-film',
+    short_description: 'High-clarity LLDPE manual and machine grade stretch wrap rolls for secure pallet unitizing.',
+    description: 'Puncture-resistant cast stretch film offering strong cling, load retention and dust/moisture protection during transit and storage.',
+    image_url: 'https://media.base44.com/images/public/6acfc38194e1dc3bf5a3af69/2a12504c4_generated_image.png',
+    is_published: true,
+    sort_order: 4,
+  },
+  {
+    id: 'cat_bopp_tape',
+    name: 'BOPP Tape',
+    slug: 'bopp-tape',
+    short_description: 'High-tack acrylic adhesive BOPP packaging tapes in transparent, brown and custom printed rolls.',
+    description: 'Durable biaxially oriented polypropylene carton sealing tapes engineered for clean unwind and reliable adhesion in all climates.',
+    image_url: 'https://media.base44.com/images/public/6acfc38194e1dc3bf5a3af69/65882edf5_generated_image.png',
+    is_published: true,
+    sort_order: 5,
+  },
+];
+
+const SEED_PRODUCTS = [
+  {
+    id: 'prod_plain_corrugated',
+    name: 'Plain Corrugated Box (3 / 5 / 7 Ply)',
+    slug: 'plain-corrugated-box',
+    category_slug: 'corrugated-boxes',
+    category_name: 'Plain Corrugated Boxes',
+    short_description: 'Custom-size plain kraft corrugated shipping boxes available in 3, 5 and 7 ply strengths.',
+    description: 'Versatile RSC (Regular Slotted Container) plain corrugated boxes ideal for industrial parts, FMCG, e-commerce and export consignments. Available with custom GSM and BF ratings.',
+    image_url: 'https://media.base44.com/images/public/6acfc38194e1dc3bf5a3af69/31bcac154_generated_image.png',
+    material: 'Kraft Corrugated Board',
+    printing: 'Plain / Unprinted',
+    construction: '3 Ply / 5 Ply / 7 Ply RSC',
+    moq: '500 pcs',
+    lead_time: '4–6 days',
+    is_published: true,
+    is_featured: true,
+  },
+  {
+    id: 'prod_single_colour',
+    name: 'Single Colour Printed Corrugated Box',
+    slug: 'single-colour-printed-corrugated-box',
+    category_slug: 'single-colour-printed-boxes',
+    category_name: 'Single Colour Printed Boxes',
+    short_description: 'Flexo single-colour printed cartons for logos, barcodes, handling icons and product info.',
+    description: 'Durable corrugated shipping boxes printed with single-colour flexographic ink. Ideal for manufacturers and distributors looking for economical branded cartons.',
+    image_url: 'https://media.base44.com/images/public/6acfc38194e1dc3bf5a3af69/39ba95442_generated_image.png',
+    material: 'Kraft Corrugated Board',
+    printing: 'Single Colour Flexo',
+    construction: '3 Ply / 5 Ply RSC or Die-Cut',
+    moq: '500 pcs',
+    lead_time: '5–7 days',
+    is_published: true,
+    is_featured: true,
+  },
+  {
+    id: 'prod_offset_printed',
+    name: 'Offset Printed Corrugated Box',
+    slug: 'offset-printed-corrugated-box',
+    category_slug: 'offset-printed-boxes',
+    category_name: 'Offset Printed Corrugated Boxes',
+    short_description: 'Full-colour offset printed laminated boxes for retail display, FMCG and premium goods.',
+    description: 'Photo-quality multi-colour offset printed duplex top liner laminated onto strong fluted board. Available with matte, gloss, aqueous or UV coating for maximum shelf appeal.',
+    image_url: 'https://media.base44.com/images/public/6acfc38194e1dc3bf5a3af69/e0436c830_generated_image.png',
+    material: 'Duplex + Kraft Corrugated Board',
+    printing: 'Full Colour Offset',
+    construction: 'Laminated E / B / C Flute',
+    moq: '1,000 pcs',
+    lead_time: '7–10 days',
+    is_published: true,
+    is_featured: true,
+  },
+  {
+    id: 'prod_stretch_film',
+    name: 'LLDPE Stretch Film Roll',
+    slug: 'lldpe-stretch-film-roll',
+    category_slug: 'stretch-film',
+    category_name: 'Stretch Film',
+    short_description: 'High-clarity manual and machine grade stretch wrap film for pallet wrapping and bundling.',
+    description: 'Industrial-grade LLDPE stretch film with high tear resistance, superior stretchability and strong cling. Protects palletized goods from dust, moisture and shifting during transport.',
+    image_url: 'https://media.base44.com/images/public/6acfc38194e1dc3bf5a3af69/2a12504c4_generated_image.png',
+    material: 'LLDPE Cast Film (23–30 Micron)',
+    printing: 'Clear / Tinted',
+    construction: 'Manual & Machine Grade Rolls',
+    moq: '60 kg',
+    lead_time: '2–3 days',
+    is_published: true,
+    is_featured: true,
+  },
+  {
+    id: 'prod_bopp_tape',
+    name: 'BOPP Self-Adhesive Packaging Tape',
+    slug: 'bopp-packaging-tape',
+    category_slug: 'bopp-tape',
+    category_name: 'BOPP Tape',
+    short_description: 'Strong-grip BOPP carton sealing tape in clear, brown and custom logo printed options.',
+    description: 'High-tack acrylic emulsion adhesive BOPP tapes suited for manual dispensers and automated carton sealing lines. Available in 24mm, 36mm, 48mm, 60mm and 72mm widths.',
+    image_url: 'https://media.base44.com/images/public/6acfc38194e1dc3bf5a3af69/65882edf5_generated_image.png',
+    material: 'BOPP Film + Acrylic Adhesive',
+    printing: 'Clear / Brown / Custom Printed',
+    construction: '40–55 Micron Rolls',
+    moq: '1 Box (72 rolls)',
+    lead_time: '2–3 days',
+    is_published: true,
+    is_featured: true,
+  },
+];
+
+const SEED_DATA = {
+  Category: SEED_CATEGORIES,
+  Product: SEED_PRODUCTS,
+};
+
 DEFAULT_ENTITIES.forEach((name) => {
-  entitiesCache[name] = createEntityStore(name, []);
+  entitiesCache[name] = createEntityStore(name, SEED_DATA[name] || []);
 });
 
 const auth = {
