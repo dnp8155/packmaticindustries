@@ -90,6 +90,26 @@ export async function submitEnquiry({ contact, items, meta }) {
     .invoke('notifyEnquiry', { enquiryId: enquiry.id, referenceNumber: reference })
     .catch(() => {});
 
+  // For static Vercel deployment, open a pre-filled WhatsApp enquiry so the
+  // business receives the lead immediately on +91 99134 69404.
+  if (typeof window !== 'undefined') {
+    const itemLines = items
+      .map((item) => `• ${item.product_name || item.category_name || 'Packaging Item'}${item.quantity ? ` (Qty: ${item.quantity})` : ''}`)
+      .join('\n');
+    const message = [
+      `*New Enquiry — ${reference}*`,
+      payload.full_name ? `Name: ${payload.full_name}` : '',
+      payload.company_name ? `Company: ${payload.company_name}` : '',
+      payload.phone ? `Phone: ${payload.phone}` : '',
+      payload.email ? `Email: ${payload.email}` : '',
+      itemLines ? `\nItems:\n${itemLines}` : '',
+    ]
+      .filter(Boolean)
+      .join('\n');
+    const waUrl = `https://wa.me/919913469404?text=${encodeURIComponent(message)}`;
+    window.open(waUrl, '_blank', 'noopener,noreferrer');
+  }
+
   base44.analytics.track({
     eventName: 'quote_submitted',
     properties: {

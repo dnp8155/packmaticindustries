@@ -3,8 +3,9 @@ import { Outlet, useLocation } from 'react-router-dom';
 import Header from '@/components/site/Header';
 import Footer from '@/components/site/Footer';
 import { ContactDock } from '@/components/site/WhatsAppButton';
+import { MessageCircle } from 'lucide-react';
 import { useSiteSettings } from '@/lib/settings';
-import { hexToHslChannels } from '@/lib/brand';
+import { companyName, hexToHslChannels, whatsappLink } from '@/lib/brand';
 
 export default function SiteLayout() {
   const settings = useSiteSettings();
@@ -39,6 +40,21 @@ export default function SiteLayout() {
       </main>
       <Footer />
       <ContactDock settings={settings} />
+      {settings.whatsapp_number && (
+        <a
+          href={whatsappLink(
+            settings.whatsapp_number,
+            `Hello ${companyName(settings)}, I would like to enquire about packaging products.`
+          )}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Chat on WhatsApp"
+          className="fixed bottom-6 right-6 z-40 hidden items-center gap-2 rounded-full bg-[#25D366] px-4 py-3 text-sm font-semibold text-white shadow-lg transition-transform hover:scale-105 hover:bg-[#1fb858] lg:inline-flex"
+        >
+          <MessageCircle className="h-5 w-5" />
+          <span>WhatsApp Us</span>
+        </a>
+      )}
     </div>
   );
 }
