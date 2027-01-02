@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 Disallow: /admin
 Disallow: /admin/login
+
+Sitemap: https://packmaticindustries.vercel.app/sitemap.xml
