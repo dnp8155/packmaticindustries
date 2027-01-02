@@ -36,9 +36,15 @@ export default function Footer() {
       <div className="shell grid gap-12 py-16 lg:grid-cols-12 lg:py-20">
         <div className="lg:col-span-4">
           <div className="flex items-center gap-3">
-            <BrandLogo settings={settings} className="h-10 w-10" iconClass="h-5 w-5" />
-            <span className="font-display text-lg font-medium uppercase tracking-[0.14em] text-white">
-              {companyName(settings)}
+            <BrandLogo settings={settings} className="h-11 w-11" iconClass="h-6 w-6" />
+            <span className="h-9 w-px bg-white/30" aria-hidden="true" />
+            <span className="flex flex-col leading-none">
+              <span className="font-display text-[1.35rem] font-extrabold uppercase tracking-[0.04em] text-white">
+                PACKMATIC
+              </span>
+              <span className="mt-0.5 font-display text-[10.5px] font-semibold uppercase tracking-[0.34em] text-white/75">
+                INDUSTRIES
+              </span>
             </span>
           </div>
           <p className="mt-6 max-w-sm text-[13.5px] leading-relaxed text-white/60">
