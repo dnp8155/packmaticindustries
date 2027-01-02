@@ -170,7 +170,9 @@ export default function Footer() {
           <p>
             © {new Date().getFullYear()} {companyName(settings)}. All rights reserved.
           </p>
-          <p>Industrial packaging supply · {settings.country}</p>
+          <p>
+            Powered By <span className="text-white/70">BrightLoop Technology</span>
+          </p>
         </div>
       </div>
     </footer>
