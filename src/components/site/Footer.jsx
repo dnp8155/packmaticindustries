@@ -171,7 +171,10 @@ export default function Footer() {
             © {new Date().getFullYear()} {companyName(settings)}. All rights reserved.
           </p>
           <p>
-            Powered By <span className="text-white/70">BrightLoop Technology</span>
+            Powered By{' '}
+            <span className="bg-gradient-to-r from-[#00E5B8] via-[#00A8FF] to-[#FFB020] bg-clip-text font-display text-[11px] font-bold tracking-[0.08em] text-transparent">
+              BrightLoop Technology
+            </span>
           </p>
         </div>
       </div>
