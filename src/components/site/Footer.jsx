@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Mail, MapPin, Phone } from 'lucide-react';
+import { Download, Mail, MapPin, Phone } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { getCategories, getIndustries } from '@/lib/catalog';
 import { useSiteSettings } from '@/lib/settings';
@@ -61,6 +61,14 @@ export default function Footer() {
             <Link to="/request-quote" className="btn-signal">
               Request a Quote
             </Link>
+            <a
+              href="/Packmatic-Industries-Catalog.pdf"
+              download="Packmatic-Industries-Catalog.pdf"
+              className="inline-flex items-center gap-2 border border-white/25 px-4 py-2.5 font-mono text-[10.5px] uppercase tracking-[0.18em] text-white transition-colors hover:border-primary hover:text-primary"
+            >
+              <Download className="h-3.5 w-3.5" />
+              Download Catalog
+            </a>
           </div>
         </div>
 

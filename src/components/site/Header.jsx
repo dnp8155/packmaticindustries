@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
-import { ChevronDown, Menu, Search, X } from 'lucide-react';
+import { ChevronDown, Download, Menu, Search, X } from 'lucide-react';
 import { getCategories } from '@/lib/catalog';
 import { NAV_LINKS } from '@/lib/homeContent';
 import { useSiteSettings } from '@/lib/settings';
@@ -124,6 +124,15 @@ export default function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
+          <a
+            href="/Packmatic-Industries-Catalog.pdf"
+            download="Packmatic-Industries-Catalog.pdf"
+            className="hidden h-10 items-center gap-1.5 border border-border px-3 font-mono text-[10.5px] uppercase tracking-[0.14em] text-foreground transition-colors hover:border-primary hover:text-primary md:inline-flex"
+            aria-label="Download product catalog"
+          >
+            <Download className="h-3.5 w-3.5" />
+            Catalog
+          </a>
           <button
             type="button"
             onClick={() => setSearchOpen((open) => !open)}
