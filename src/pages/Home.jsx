@@ -3,7 +3,6 @@ import MaterialLab from '@/components/home/MaterialLab';
 import ProductWall from '@/components/home/ProductWall';
 import TechnicalRegister from '@/components/home/TechnicalRegister';
 import StructuralAnatomy from '@/components/home/StructuralAnatomy';
-import Configurator from '@/components/home/Configurator';
 import IndustriesPanels from '@/components/home/IndustriesPanels';
 import CustomSolutions from '@/components/home/CustomSolutions';
 import Process from '@/components/home/Process';
@@ -56,7 +55,6 @@ export default function Home() {
       <ProductWall />
       <TechnicalRegister />
       <StructuralAnatomy />
-      <Configurator />
       <IndustriesPanels />
       <CustomSolutions />
       <Process />
